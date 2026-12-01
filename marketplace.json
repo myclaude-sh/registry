@@ -165,7 +165,7 @@
       "name": "app-pain",
       "display_name": "App Pain",
       "description": "Mine app-store reviews of any iOS/Android/macOS/WordPress/Chrome app into ranked pain-point clusters with evidence quotes. No API key needed.",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": "hawkmill",
       "license": "MIT",
       "source": {
