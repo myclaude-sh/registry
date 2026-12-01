@@ -162,6 +162,26 @@
       "price": 49.9
     },
     {
+      "name": "app-pain",
+      "display_name": "App Pain",
+      "description": "Mine app-store reviews into ranked pain-point clusters with evidence quotes.",
+      "version": "1.0.0",
+      "author": "hawkmill",
+      "license": "MIT",
+      "source": {
+        "type": "github",
+        "owner": "myclaude-sh",
+        "repo": "app-pain"
+      },
+      "install": {
+        "type": "skill",
+        "entry": "SKILL.md"
+      },
+      "tags": [],
+      "marketplace_url": "https://myclaude.sh/p/app-pain",
+      "price": 0
+    },
+    {
       "name": "aws-ir-lite",
       "display_name": "AWS IR Lite: Free GuardDuty Finding Triage",
       "description": "Free GuardDuty triage: paste a finding, get a verdict, false-positive checks, MITRE ATT&CK mapping and read-only next steps. No AWS access needed.",
