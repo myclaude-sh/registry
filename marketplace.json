@@ -164,8 +164,8 @@
     {
       "name": "app-pain",
       "display_name": "App Pain",
-      "description": "Mine app-store reviews into ranked pain-point clusters with evidence quotes.",
-      "version": "1.0.1",
+      "description": "Mine app-store reviews of any iOS/Android/macOS/WordPress/Chrome app into ranked pain-point clusters with evidence quotes. No API key needed.",
+      "version": "1.0.3",
       "author": "hawkmill",
       "license": "MIT",
       "source": {
@@ -177,7 +177,14 @@
         "type": "skill",
         "entry": "SKILL.md"
       },
-      "tags": [],
+      "tags": [
+        "app-reviews",
+        "market-research",
+        "competitive-intelligence",
+        "app-store",
+        "claude-code",
+        "skill"
+      ],
       "marketplace_url": "https://myclaude.sh/p/app-pain",
       "price": 0
     },
