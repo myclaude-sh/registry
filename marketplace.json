@@ -189,6 +189,33 @@
       "price": 0
     },
     {
+      "name": "app-review-recovery",
+      "display_name": "App Review Recovery",
+      "description": "Draft store replies to 1-3 star app reviews using 34 patterns compiled from 2,863 public developer replies. Pure markdown, no scripts, no API key.",
+      "version": "1.0.0",
+      "author": "hawkmill",
+      "license": "MIT",
+      "source": {
+        "type": "github",
+        "owner": "myclaude-sh",
+        "repo": "app-review-recovery"
+      },
+      "install": {
+        "type": "skill",
+        "entry": "SKILL.md"
+      },
+      "tags": [
+        "app-reviews",
+        "developer-reply",
+        "customer-support",
+        "google-play",
+        "review-management",
+        "skill"
+      ],
+      "marketplace_url": "https://myclaude.sh/p/app-review-recovery",
+      "price": 0
+    },
+    {
       "name": "aws-ir-lite",
       "display_name": "AWS IR Lite: Free GuardDuty Finding Triage",
       "description": "Free GuardDuty triage: paste a finding, get a verdict, false-positive checks, MITRE ATT&CK mapping and read-only next steps. No AWS access needed.",
